@@ -41,6 +41,7 @@ export const siteConfig: SiteConfig = {
       id: 'luxury-fashion-store',
       title: 'Luxury Fashion Store',
       liveUrl: 'https://frontend-e-commerce-sage.vercel.app/',
+      isHidden: false,
       description:
         'A high-end fashion e-commerce platform featuring virtual try-on, personalized recommendations, and seamless checkout experience.',
       technologies: [
@@ -69,6 +70,7 @@ export const siteConfig: SiteConfig = {
     {
       id: 'multi-vendor-marketplace',
       title: 'Multi-Vendor Marketplace',
+      isHidden: true,
       description:
         'A scalable marketplace platform connecting independent fashion brands with customers, featuring vendor dashboards and real-time inventory.',
       technologies: [
@@ -97,6 +99,7 @@ export const siteConfig: SiteConfig = {
     {
       id: 'px-vw-vh-converter',
       title: 'PX/VW/VH Converter',
+      isHidden: false,
       liveUrl: 'https://px-vw-vh-converter.vercel.app/',
       description:
         'A responsive unit conversion tool built with Vue 3, TypeScript, and Vite for quick and accurate pixel-to-viewport conversions.',

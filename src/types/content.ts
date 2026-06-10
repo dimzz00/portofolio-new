@@ -24,6 +24,7 @@ export interface Project {
   image?: string
   liveUrl?: string
   sourceUrl?: string
+  isHidden?: boolean
 }
 
 export interface Experience {

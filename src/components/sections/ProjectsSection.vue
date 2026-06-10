@@ -29,7 +29,7 @@ function toggleProject(id: string) {
 
       <div class="space-y-6">
         <article
-          v-for="project in siteConfig.projects"
+          v-for="project in siteConfig.projects.filter(ar=>!ar.isHidden)"
           :key="project.id"
           class="group cursor-pointer border border-neutral-200 bg-white transition-colors duration-200 hover:border-black"
           :class="{ 'border-black': expandedProject === project.id }"
